@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New User</title>
+</head>
+<body>
+    <h2>Add new user in the db</h2>
+    <form method="POST" action="/user/new">
+        <label for="newId">Enter your new ID:</label>
+        <input type="text" name="newId" id="newId">
+        <label for="newEmail">Enter your new Email:</label>
+        <input type="text" name="newEmail" id="newEmail">
+        <label for="newUser">Enter your new username:</label>
+        <input type="text" name="newUser" id="newUser">
+        <label for="newPass">Create your Password:</label>
+        <input type="password" name="newPass" id="newPass" placeholder="Create Your Password">
+        <button type="submit">Add User</button>
+    </form>
+</body>
+</html>
